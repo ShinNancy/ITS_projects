@@ -1,0 +1,22 @@
+# Bỏ thư mục môi trường ảo
+venv/
+.env/
+
+# Bỏ thư mục data / dataset
+data/
+dataset/
+models/
+
+# Nếu có nhiều kiểu đặt tên
+*/data/
+*/dataset/
+
+# File lớn, model, cache (tuỳ chọn thêm)
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Python cache
+__pycache__/
+*.pyc
